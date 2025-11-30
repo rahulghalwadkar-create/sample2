@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vastrani Creation | Expert Boutique & Tailoring in Pune</title>
+    <meta name="description" content="Vastrani Creation - Premier Ladies Tailor, Boutique, and Embroidery Services on Sinhgad Road, Dhayari Phata, Pune.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'brand-gold': '#d4af37',
+                        'brand-maroon': '#590d22',
+                        'brand-cream': '#fdfbf7',
+                        'brand-dark': '#2c1a1d',
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Lato"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Styles */
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1605293296191-d864c0b92540?q=80&w=2000&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+        
+        .card-zoom:hover img {
+            transform: scale(1.05);
+        }
+        
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+    </style>
+</head>
+<body class="font-sans text-brand-dark bg-brand-cream antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-sm shadow-md transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <a href="#" class="font-serif text-3xl font-bold text-brand-maroon tracking-wider">
+                    Vastrani<span class="text-brand-gold">.</span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="#home" class="text-brand-dark hover:text-brand-maroon font-medium transition-colors">Home</a>
+                    <a href="#about" class="text-brand-dark hover:text-brand-maroon font-medium transition-colors">About</a>
+                    <a href="#services" class="text-brand-dark hover:text-brand-maroon font-medium transition-colors">Services</a>
+                    <a href="#testimonials" class="text-brand-dark hover:text-brand-maroon font-medium transition-colors">Reviews</a>
+                    <a href="#contact" class="px-6 py-2 bg-brand-maroon text-white rounded-full hover:bg-brand-dark transition-colors shadow-lg">Visit Us</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-brand-dark focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Panel -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100">
+            <div class="flex flex-col px-6 py-4 space-y-4">
+                <a href="#home" class="text-brand-dark hover:text-brand-maroon font-medium" onclick="toggleMenu()">Home</a>
+                <a href="#about" class="text-brand-dark hover:text-brand-maroon font-medium" onclick="toggleMenu()">About</a>
+                <a href="#services" class="text-brand-dark hover:text-brand-maroon font-medium" onclick="toggleMenu()">Services</a>
+                <a href="#testimonials" class="text-brand-dark hover:text-brand-maroon font-medium" onclick="toggleMenu()">Reviews</a>
+                <a href="#contact" class="text-brand-maroon font-bold" onclick="toggleMenu()">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg h-screen flex items-center justify-center text-center px-4 relative">
+        <div class="text-white max-w-4xl mx-auto pt-16">
+            <p class="font-serif italic text-xl md:text-2xl mb-4 text-brand-gold fade-in-up">Welcome to Vastrani Creation</p>
+            <h1 class="font-serif text-5xl md:text-7xl font-bold mb-6 leading-tight fade-in-up delay-100">
+                The Art of <br> Perfect Stitching
+            </h1>
+            <p class="text-lg md:text-xl mb-10 text-gray-200 font-light fade-in-up delay-200">
+                Dhayari Phata's most trusted boutique for custom tailoring, embroidery, and designer wear.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4 fade-in-up delay-300">
+                <a href="#services" class="px-8 py-3 bg-brand-gold text-brand-dark font-semibold rounded hover:bg-white transition-all duration-300 shadow-lg">
+                    Our Services
+                </a>
+                <a href="#contact" class="px-8 py-3 border border-white text-white font-semibold rounded hover:bg-white hover:text-brand-maroon transition-all duration-300">
+                    Locate Us
+                </a>
+            </div>
+        </div>
+        
+        <!-- Scroll Down Indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <a href="#about" class="text-white opacity-70 hover:opacity-100">
+                <i class="fas fa-chevron-down text-2xl"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Highlights -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-brand-cream rounded-full flex items-center justify-center mx-auto mb-4 text-brand-maroon">
+                        <i class="fas fa-ruler-combined text-2xl"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-2">Custom Tailoring</h3>
+                    <p class="text-gray-600">Expert tailoring for blouses, suits, and dresses ensuring the perfect fit for every body type.</p>
+                </div>
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-brand-cream rounded-full flex items-center justify-center mx-auto mb-4 text-brand-maroon">
+                        <i class="fas fa-palette text-2xl"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-2">Embroidery Work</h3>
+                    <p class="text-gray-600">Intricate hand and machine embroidery designs to add a touch of elegance to your outfits.</p>
+                </div>
+                <div class="p-6">
+                    <div class="w-16 h-16 bg-brand-cream rounded-full flex items-center justify-center mx-auto mb-4 text-brand-maroon">
+                        <i class="fas fa-clock text-2xl"></i>
+                    </div>
+                    <h3 class="font-serif text-xl font-bold mb-2">Timely Delivery</h3>
+                    <p class="text-gray-600">We value your time. Known for punctual delivery even during the busy wedding season.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-brand-cream">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2 relative">
+                    <div class="absolute top-4 -left-4 w-full h-full border-2 border-brand-gold rounded-lg z-0"></div>
+                    <img src="https://images.unsplash.com/photo-1596558450255-7c0bbf99d588?q=80&w=800&auto=format&fit=crop" 
+                         alt="Tailoring Workshop" 
+                         class="relative z-10 rounded-lg shadow-xl w-full h-auto object-cover aspect-[4/5]">
+                </div>
+                <div class="md:w-1/2">
+                    <h4 class="text-brand-maroon font-bold tracking-widest uppercase mb-2 text-sm">About Us</h4>
+                    <h2 class="font-serif text-4xl md:text-5xl font-bold mb-6 text-brand-dark">Precision & Passion in Every Stitch</h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Located near Dharmavat Nagar at Dhayari Phata, <strong>Vastrani Creation</strong> has established itself as a premier destination for women's fashion in Pune. With over 5 years of dedicated service, we specialize in transforming fabrics into dream outfits.
+                    </p>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        Our boutique is celebrated for its attention to detail, whether it's a simple alteration or a heavy bridal blouse. Rated 4.8 stars by our happy customers, we pride ourselves on understanding exactly what you need.
+                    </p>
+                    
+                    <div class="flex gap-4">
+                        <div>
+                            <span class="block text-3xl font-serif font-bold text-brand-maroon">5+</span>
+                            <span class="text-sm text-gray-500">Years Serving Pune</span>
+                        </div>
+                        <div class="w-px bg-gray-300 h-12"></div>
+                        <div>
+                            <span class="block text-3xl font-serif font-bold text-brand-maroon">4.8</span>
+                            <span class="text-sm text-gray-500">Star Rating</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="font-serif text-4xl font-bold text-brand-dark mb-4">Our Expertise</h2>
+                <div class="w-24 h-1 bg-brand-gold mx-auto"></div>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">From concept to creation, we handle it all.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-lg shadow-md aspect-[3/4] card-zoom">
+                        <img src="https://images.unsplash.com/photo-1598532163257-5290b230833a?q=80&w=800&auto=format&fit=crop" alt="Bridal Blouse Stitching" class="w-full h-full object-cover transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-6">
+                            <div class="text-white">
+                                <h3 class="font-serif text-2xl font-bold mb-1">Bridal Blouses</h3>
+                                <p class="text-sm text-gray-200 opacity-0 group-hover:opacity-100 transition-opacity duration-300">Custom fits with heavy embroidery</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-lg shadow-md aspect-[3/4] card-zoom">
+                        <img src="https://images.unsplash.com/photo-1550614000-4b9519e0945e?q=80&w=800&auto=format&fit=crop" alt="Dress Alterations" class="w-full h-full object-cover transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-6">
+                            <div class="text-white">
+                                <h3 class="font-serif text-2xl font-bold mb-1">Dress Alterations</h3>
+                                <p class="text-sm text-gray-200 opacity-0 group-hover:opacity-100 transition-opacity duration-300">Perfecting the fit of your ready-mades</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="group cursor-pointer">
+                    <div class="relative overflow-hidden rounded-lg shadow-md aspect-[3/4] card-zoom">
+                        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=800&auto=format&fit=crop" alt="Boutique Fabric" class="w-full h-full object-cover transition-transform duration-500">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-6">
+                            <div class="text-white">
+                                <h3 class="font-serif text-2xl font-bold mb-1">Fabric & Design</h3>
+                                <p class="text-sm text-gray-200 opacity-0 group-hover:opacity-100 transition-opacity duration-300">Consultation and material selection</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-20 bg-brand-dark text-white">
+        <div class="container mx-auto px-6">
+            <h2 class="font-serif text-4xl font-bold text-center mb-16">What Our Clients Say</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-white/10 p-8 rounded-lg backdrop-blur-sm">
+                    <div class="flex text-brand-gold mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-300 italic mb-6">"Vastrani Creation is the best for stitching in Dhayari. They stitched my blouse perfectly in just 2 days!"</p>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 rounded-full bg-gray-500 overflow-hidden mr-3">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="User" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-sm">Snehal Patil</h5>
+                            <span class="text-xs text-gray-400">Dhayari, Pune</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white/10 p-8 rounded-lg backdrop-blur-sm">
+                    <div class="flex text-brand-gold mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-300 italic mb-6">"Very polite staff and excellent finishing. Their embroidery work is very detailed."</p>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 rounded-full bg-gray-500 overflow-hidden mr-3">
+                            <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="User" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-sm">Pooja Deshmukh</h5>
+                            <span class="text-xs text-gray-400">Sinhgad Road</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white/10 p-8 rounded-lg backdrop-blur-sm">
+                    <div class="flex text-brand-gold mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p class="text-gray-300 italic mb-6">"A hidden gem in Madhukosh Society. They always deliver on time which is very rare these days."</p>
+                    <div class="flex items-center">
+                        <div class="w-10 h-10 rounded-full bg-gray-500 overflow-hidden mr-3">
+                            <img src="https://randomuser.me/api/portraits/women/12.jpg" alt="User" class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-sm">Aarti Joshi</h5>
+                            <span class="text-xs text-gray-400">Pune</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-brand-cream">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Contact Info -->
+                <div>
+                    <h2 class="font-serif text-4xl font-bold text-brand-dark mb-6">Visit Our Boutique</h2>
+                    <p class="text-gray-600 mb-8">We are conveniently located at Dhayari Phata. Drop by for a consultation.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 bg-brand-maroon text-white rounded-full flex items-center justify-center shrink-0 mt-1">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="font-bold text-brand-dark">Address</h4>
+                                <p class="text-gray-600">Vastrani Creation,<br>Shop No. 3, F Wing, Madhukosh Society,<br>Near Dharmavat Nagar, Dhayari Phata,<br>Sinhgad Road, Pune - 411041</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 bg-brand-maroon text-white rounded-full flex items-center justify-center shrink-0 mt-1">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="font-bold text-brand-dark">Phone</h4>
+                                <p class="text-gray-600">+91 98765 43210</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start">
+                            <div class="w-10 h-10 bg-brand-maroon text-white rounded-full flex items-center justify-center shrink-0 mt-1">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="ml-4">
+                                <h4 class="font-bold text-brand-dark">Opening Hours</h4>
+                                <p class="text-gray-600">
+                                    Mon - Sat: 10:00 AM - 8:00 PM<br>
+                                    <span class="text-brand-maroon font-semibold">Sunday: Closed</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form -->
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <h3 class="font-serif text-2xl font-bold mb-6 text-brand-dark">Get a Quote</h3>
+                    <form onsubmit="event.preventDefault(); document.getElementById('success-msg').classList.remove('hidden');" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+                            <input type="text" required class="w-full px-4 py-2 border border-gray-300 rounded focus:ring-2 focus:ring-brand-maroon focus:border-transparent outline-none transition-all">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Phone Number</label>
+                            <input type="tel" class="w-full px-4 py-2 border border-gray-300 rounded focus:ring-2 focus:ring-brand-maroon focus:border-transparent outline-none transition-all">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Service Needed</label>
+                            <select class="w-full px-4 py-2 border border-gray-300 rounded focus:ring-2 focus:ring-brand-maroon focus:border-transparent outline-none transition-all">
+                                <option>New Stitching</option>
+                                <option>Alteration</option>
+                                <option>Embroidery Work</option>
+                                <option>Boutique Collection</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-2 border border-gray-300 rounded focus:ring-2 focus:ring-brand-maroon focus:border-transparent outline-none transition-all"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-brand-maroon text-white font-bold py-3 rounded hover:bg-brand-dark transition-colors duration-300">
+                            Send Request
+                        </button>
+                        <!-- Success Message -->
+                        <div id="success-msg" class="hidden mt-4 p-3 bg-green-100 text-green-700 text-sm rounded">
+                            Thank you! We will call you shortly to confirm your appointment.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Embed for Dhayari Phata Location -->
+    <section class="h-64 w-full bg-gray-200">
+        <!-- Embedding location for Madhukosh Society/Dhayari Phata area -->
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.821932474149!2d73.82421331481273!3d18.465549887440364!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2956f296c568b%3A0x6b45a0833157e127!2sDhayari%20Phata%2C%20Pune!5e0!3m2!1sen!2sin!4v1628173456789!5m2!1sen!2sin" 
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-white pt-16 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <div class="col-span-1 md:col-span-2">
+                    <a href="#" class="font-serif text-3xl font-bold text-white tracking-wider">
+                        Vastrani<span class="text-brand-gold">.</span>
+                    </a>
+                    <p class="text-gray-400 mt-4 max-w-sm">
+                        Premier Ladies Tailor & Boutique in Dhayari Phata, Pune. Dedicated to perfect fits and beautiful designs.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4 text-brand-gold">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-white transition-colors">About Us</a></li>
+                        <li><a href="#services" class="hover:text-white transition-colors">Services</a></li>
+                        <li><a href="#contact" class="hover:text-white transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold text-lg mb-4 text-brand-gold">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-brand-maroon transition-colors">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-blue-600 transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-green-600 transition-colors">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 pt-8 text-center text-gray-500 text-sm">
+                <p>&copy; 2023 Vastrani Creation. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu and Interactions -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        function toggleMenu() {
+            mobileMenu.classList.toggle('hidden');
+        }
+
+        mobileBtn.addEventListener('click', toggleMenu);
+
+        // Navbar Scroll Effect
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-lg');
+                navbar.classList.remove('py-4');
+                navbar.classList.add('py-2');
+            } else {
+                navbar.classList.remove('shadow-lg');
+                navbar.classList.remove('py-2');
+                navbar.classList.add('py-4');
+            }
+        });
+        
+        // Simple Intersection Observer for Fade-in animation on scroll
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in-up');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section > div').forEach((section) => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
